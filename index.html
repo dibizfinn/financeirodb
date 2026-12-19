@@ -9,7 +9,7 @@
 
     <!-- Instalável como app (Android, iPhone e computador) -->
     <link rel="manifest" href="manifest.webmanifest" />
-    <meta name="theme-color" content="#e7b9bf" />
+    <meta name="theme-color" content="#f6b896" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -19,18 +19,13 @@
 
     <style id="expo-reset">
       html, body { height: 100%; }
-      /* Fundo rosa-empoeirado desfocado, com brilho claro em diagonal e granulado leve */
-      html { background: #e4b6bc; }
+      /* Fundo pastel: pêssego no alto clareando para rosa, com uma "aura" rosa e pêssego no meio */
+      html { background: #f8cdb8; }
       body {
         background:
-          url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.5 0 0 0 0 0.4 0 0 0 0 0.45 0 0 0 0.09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
-          radial-gradient(260px 340px at 62% 30%, rgba(246,232,238,0.95) 0%, rgba(246,232,238,0) 70%),
-          radial-gradient(300px 380px at 50% 62%, rgba(244,226,236,0.85) 0%, rgba(244,226,236,0) 70%),
-          radial-gradient(360px 300px at 18% 92%, rgba(246,232,240,0.95) 0%, rgba(246,232,240,0) 72%),
-          radial-gradient(320px 260px at 10% 22%, rgba(206,150,156,0.55) 0%, rgba(206,150,156,0) 70%),
-          radial-gradient(380px 460px at 100% 72%, rgba(184,132,140,0.6) 0%, rgba(184,132,140,0) 70%),
-          radial-gradient(420px 300px at 85% 0%, rgba(214,160,160,0.5) 0%, rgba(214,160,160,0) 70%),
-          linear-gradient(180deg, #e7b9bf 0%, #e9bcc5 45%, #e7c3cf 75%, #e0bcc6 100%);
+          radial-gradient(closest-side, rgba(255,220,228,0.95) 0%, rgba(252,206,218,0.85) 30%, rgba(246,178,196,0.45) 52%, rgba(249,186,152,0.5) 70%, rgba(249,190,160,0) 100%) 50% 56% / 560px 560px no-repeat,
+          radial-gradient(420px 300px at 85% 4%, rgba(246,170,130,0.45) 0%, rgba(246,170,130,0) 70%),
+          linear-gradient(180deg, #f6b896 0%, #f8c4a8 20%, #fad2c2 42%, #fbdbd6 62%, #f5dcd9 82%, #eed9d6 100%);
         background-attachment: fixed;
       }
       /* Fonte geométrica e fina (Poppins, incluída no app — licença OFL) */
@@ -47,7 +42,7 @@
   <body>
     <noscript>Ative o JavaScript para usar o Financeiro.</noscript>
     <div id="root"></div>
-    <script src="js/app.js?v=76590afe98" defer></script>
+    <script src="js/app.js?v=3ed02433e3" defer></script>
     <script>
       if ('serviceWorker' in navigator) {
         // quando sai uma versão nova, recarrega sozinho uma vez para mostrar a novidade
