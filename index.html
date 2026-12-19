@@ -2,6 +2,7 @@
 <html lang="pt-BR">
   <head>
     <meta charset="utf-8" />
+    <script>try { var t = localStorage.getItem("financeiroGeralTemaV1"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) {}</script>
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
     <title>Planner Financeiro</title>
     <meta name="description" content="Spoiler: foi o delivery. Seus dados ficam só no seu celular." />
@@ -52,9 +53,14 @@
       body { overflow: hidden; margin: 0; }
       /* Modo escuro (segue o celular) */
       @media (prefers-color-scheme: dark) {
-        html { background: #1e1218; }
-        body { background: radial-gradient(420px 300px at 0% 0%, rgba(140,58,70,0.28) 0%, transparent 70%), radial-gradient(360px 260px at 100% 30%, rgba(90,50,40,0.25) 0%, transparent 70%), #1e1218; background-attachment: fixed; }
+        html:not([data-theme="light"]) { background: #1e1218; }
+        html:not([data-theme="light"]) body { background: radial-gradient(420px 300px at 0% 0%, rgba(140,58,70,0.28) 0%, transparent 70%), radial-gradient(360px 260px at 100% 30%, rgba(90,50,40,0.25) 0%, transparent 70%), #1e1218; background-attachment: fixed; }
       }
+      /* Escolha feita na lua/sol do app */
+      html[data-theme="dark"] { background: #1e1218; }
+      html[data-theme="dark"] body { background: radial-gradient(420px 300px at 0% 0%, rgba(140,58,70,0.28) 0%, transparent 70%), radial-gradient(360px 260px at 100% 30%, rgba(90,50,40,0.25) 0%, transparent 70%), #1e1218; background-attachment: fixed; }
+      html[data-theme="light"] { background: #F5EDE4; }
+      html[data-theme="light"] body {         background:           radial-gradient(420px 300px at 0% 0%, rgba(241,211,223,0.45) 0%, transparent 70%),           radial-gradient(360px 260px at 100% 30%, rgba(236,222,204,0.9) 0%, transparent 70%),           #F5EDE4;         background-attachment: fixed;       }
       #root { display: flex; height: 100%; flex: 1; }
     </style>
       <!-- contador de visitas (GoatCounter): só conta aberturas, não lê dados do app -->
@@ -63,10 +69,10 @@
   <body>
     <noscript>Ative o JavaScript para usar o Planner Financeiro.</noscript>
     <div id="root"></div>
-    <script src="js/app.js?v=2e7ec55423" defer></script>
+    <script src="js/app.js?v=26058296ea" defer></script>
     <script>
       // trocou o modo claro/escuro do aparelho: recarrega para aplicar as cores
-      try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => location.reload()); } catch (e) {}
+      try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { if (!localStorage.getItem('financeiroGeralTemaV1')) location.reload(); }); } catch (e) {}
       if ('serviceWorker' in navigator) {
         // quando sai uma versão nova, recarrega sozinho uma vez para mostrar a novidade
         let reloaded = false, had = !!navigator.serviceWorker.controller;
