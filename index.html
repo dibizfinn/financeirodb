@@ -23,7 +23,7 @@
 
     <!-- Instalável como app (Android, iPhone e computador) -->
     <link rel="manifest" href="manifest.webmanifest" />
-    <meta name="theme-color" content="#F5EDE4" />
+    <meta name="theme-color" content="#EDE6DE" />
     <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1e1218" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -35,12 +35,12 @@
     <style id="expo-reset">
       html, body { height: 100%; }
       /* Fundo creme-areia (paleta Vinho e areia) */
-      html { background: #F5EDE4; }
+      html { background: #EDE6DE; }
       body {
         background:
-          radial-gradient(420px 300px at 0% 0%, rgba(241,211,223,0.45) 0%, transparent 70%),
-          radial-gradient(360px 260px at 100% 30%, rgba(236,222,204,0.9) 0%, transparent 70%),
-          #F5EDE4;
+          radial-gradient(420px 300px at 0% 0%, rgba(230,197,202,0.55) 0%, transparent 70%),
+          radial-gradient(360px 260px at 100% 30%, rgba(205,186,123,0.30) 0%, transparent 70%),
+          #EDE6DE;
         background-attachment: fixed;
       }
       /* Fonte geométrica e fina (Poppins, incluída no app — licença OFL) */
@@ -59,8 +59,8 @@
       /* Escolha feita na lua/sol do app */
       html[data-theme="dark"] { background: #1e1218; }
       html[data-theme="dark"] body { background: radial-gradient(420px 300px at 0% 0%, rgba(140,58,70,0.28) 0%, transparent 70%), radial-gradient(360px 260px at 100% 30%, rgba(90,50,40,0.25) 0%, transparent 70%), #1e1218; background-attachment: fixed; }
-      html[data-theme="light"] { background: #F5EDE4; }
-      html[data-theme="light"] body {         background:           radial-gradient(420px 300px at 0% 0%, rgba(241,211,223,0.45) 0%, transparent 70%),           radial-gradient(360px 260px at 100% 30%, rgba(236,222,204,0.9) 0%, transparent 70%),           #F5EDE4;         background-attachment: fixed;       }
+      html[data-theme="light"] { background: #EDE6DE; }
+      html[data-theme="light"] body {         background:           radial-gradient(420px 300px at 0% 0%, rgba(230,197,202,0.55) 0%, transparent 70%),           radial-gradient(360px 260px at 100% 30%, rgba(205,186,123,0.30) 0%, transparent 70%),           #EDE6DE;         background-attachment: fixed;       }
       #root { display: flex; height: 100%; flex: 1; }
     </style>
       <!-- contador de visitas (GoatCounter): só conta aberturas, não lê dados do app -->
@@ -69,7 +69,7 @@
   <body>
     <noscript>Ative o JavaScript para usar o Planner Financeiro.</noscript>
     <div id="root"></div>
-    <script src="js/app.js?v=ee182aba56" defer></script>
+    <script src="js/app.js?v=1b1d4471a0" defer></script>
     <script>
       // trocou o modo claro/escuro do aparelho: recarrega para aplicar as cores
       try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { if (!localStorage.getItem('financeiroGeralTemaV1')) location.reload(); }); } catch (e) {}
