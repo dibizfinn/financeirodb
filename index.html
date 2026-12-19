@@ -9,7 +9,7 @@
 
     <!-- Instalável como app (Android, iPhone e computador) -->
     <link rel="manifest" href="manifest.webmanifest" />
-    <meta name="theme-color" content="#f2f2f4" />
+    <meta name="theme-color" content="#ab9d8f" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -19,14 +19,14 @@
 
     <style id="expo-reset">
       html, body { height: 100%; }
-      /* Fundo cinza-claro neutro com manchas pastel bem suaves (lilás, menta, rosado) */
-      html { background: #ebebee; }
+      /* Fundo rosado-malva: bege acinzentado no alto, rosa empoeirado embaixo, com brilhos de vidro líquido */
+      html { background: #c99fb1; }
       body {
         background:
-          radial-gradient(520px 380px at 88% 6%, rgba(206,198,244,0.55) 0%, rgba(206,198,244,0) 65%),
-          radial-gradient(460px 380px at 4% 30%, rgba(196,232,208,0.45) 0%, rgba(196,232,208,0) 62%),
-          radial-gradient(520px 420px at 96% 70%, rgba(244,202,214,0.45) 0%, rgba(244,202,214,0) 64%),
-          linear-gradient(180deg, #f2f2f4 0%, #ebebee 50%, #e3e3e8 100%);
+          radial-gradient(380px 260px at 12% 38%, rgba(255,255,255,0.22) 0%, rgba(255,255,255,0) 70%),
+          radial-gradient(520px 300px at 85% 78%, rgba(255,226,236,0.45) 0%, rgba(255,226,236,0) 70%),
+          radial-gradient(600px 380px at 50% -6%, rgba(150,140,118,0.55) 0%, rgba(150,140,118,0) 70%),
+          linear-gradient(180deg, #a39585 0%, #b2939a 22%, #bb889f 48%, #c596ab 75%, #d3adbe 100%);
         background-attachment: fixed;
       }
       /* Fonte geométrica e fina (Poppins, incluída no app — licença OFL) */
@@ -43,7 +43,7 @@
   <body>
     <noscript>Ative o JavaScript para usar o Financeiro.</noscript>
     <div id="root"></div>
-    <script src="js/app.js?v=d39f7e9e8e" defer></script>
+    <script src="js/app.js?v=3e5f677bac" defer></script>
     <script>
       if ('serviceWorker' in navigator) {
         // quando sai uma versão nova, recarrega sozinho uma vez para mostrar a novidade
