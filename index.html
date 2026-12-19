@@ -9,7 +9,7 @@
 
     <!-- Instalável como app (Android, iPhone e computador) -->
     <link rel="manifest" href="manifest.webmanifest" />
-    <meta name="theme-color" content="#f6b896" />
+    <meta name="theme-color" content="#e4b6a8" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -19,13 +19,16 @@
 
     <style id="expo-reset">
       html, body { height: 100%; }
-      /* Fundo pastel: pêssego no alto clareando para rosa, com uma "aura" rosa e pêssego no meio */
-      html { background: #f8cdb8; }
+      /* Fundo pôr do sol: céu rosado-pêssego com nuvens claras no alto, terracota suave embaixo */
+      html { background: #e8c2b6; }
       body {
         background:
-          radial-gradient(closest-side, rgba(255,220,228,0.95) 0%, rgba(252,206,218,0.85) 30%, rgba(246,178,196,0.45) 52%, rgba(249,186,152,0.5) 70%, rgba(249,190,160,0) 100%) 50% 56% / 560px 560px no-repeat,
-          radial-gradient(420px 300px at 85% 4%, rgba(246,170,130,0.45) 0%, rgba(246,170,130,0) 70%),
-          linear-gradient(180deg, #f6b896 0%, #f8c4a8 20%, #fad2c2 42%, #fbdbd6 62%, #f5dcd9 82%, #eed9d6 100%);
+          radial-gradient(520px 240px at 78% 6%, rgba(255,232,218,0.75) 0%, rgba(255,232,218,0) 65%),
+          radial-gradient(420px 200px at 20% 16%, rgba(250,222,210,0.6) 0%, rgba(250,222,210,0) 65%),
+          radial-gradient(420px 420px at 96% 60%, rgba(214,130,120,0.45) 0%, rgba(214,130,120,0) 62%),
+          radial-gradient(360px 300px at 4% 70%, rgba(236,170,186,0.45) 0%, rgba(236,170,186,0) 62%),
+          radial-gradient(760px 520px at 10% 104%, rgba(190,120,110,0.5) 0%, rgba(190,120,110,0) 62%),
+          linear-gradient(180deg, #e4b6a8 0%, #e9c1b6 28%, #ebc4bc 50%, #e3b4b0 76%, #d6a39e 100%);
         background-attachment: fixed;
       }
       /* Fonte geométrica e fina (Poppins, incluída no app — licença OFL) */
@@ -42,7 +45,7 @@
   <body>
     <noscript>Ative o JavaScript para usar o Financeiro.</noscript>
     <div id="root"></div>
-    <script src="js/app.js?v=3ed02433e3" defer></script>
+    <script src="js/app.js?v=cae36cfd8a" defer></script>
     <script>
       if ('serviceWorker' in navigator) {
         // quando sai uma versão nova, recarrega sozinho uma vez para mostrar a novidade
