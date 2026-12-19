@@ -1,6 +1,6 @@
 {
-  "name": "Financeiro",
-  "short_name": "Financeiro",
+  "name": "Planner Financeiro",
+  "short_name": "Planner",
   "description": "Controle financeiro pessoal: lançamentos, categorias, cartões, investimentos e saldo em conta.",
   "lang": "pt-BR",
   "start_url": "./",
