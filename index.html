@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>Financeiro</title>
+    <meta name="description" content="Meu controle financeiro pessoal." />
+    <meta name="robots" content="noindex, nofollow" />
+
+    <!-- Instalável como app (Android, iPhone e computador) -->
+    <link rel="manifest" href="manifest.webmanifest" />
+    <meta name="theme-color" content="#f3d9cc" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Financeiro" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon-v3.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32-v3.png" />
+
+    <style id="expo-reset">
+      html, body { height: 100%; }
+      /* Fundo em tons de pôr do sol: céu pêssego no topo, rosado e terracota suave embaixo */
+      html { background: #efd8d0; }
+      body {
+        background:
+          radial-gradient(700px 420px at 75% 4%, rgba(255,236,220,0.95) 0%, rgba(255,236,220,0) 62%),
+          radial-gradient(520px 420px at 6% 22%, rgba(246,210,200,0.9) 0%, rgba(246,210,200,0) 60%),
+          radial-gradient(420px 420px at 96% 62%, rgba(236,160,178,0.55) 0%, rgba(236,160,178,0) 62%),
+          radial-gradient(760px 520px at 10% 104%, rgba(205,140,130,0.55) 0%, rgba(205,140,130,0) 62%),
+          linear-gradient(180deg, #f4dccf 0%, #eecdc4 45%, #e6bdb6 78%, #dcaea8 100%);
+        background-attachment: fixed;
+      }
+      /* Fonte geométrica e fina (Poppins, incluída no app — licença OFL) */
+      @font-face { font-family: 'Poppins'; font-weight: 300; font-style: normal; font-display: swap; src: url('fonts/poppins-latin-300-normal.woff2') format('woff2'); }
+      @font-face { font-family: 'Poppins'; font-weight: 400; font-style: normal; font-display: swap; src: url('fonts/poppins-latin-400-normal.woff2') format('woff2'); }
+      @font-face { font-family: 'Poppins'; font-weight: 500; font-style: normal; font-display: swap; src: url('fonts/poppins-latin-500-normal.woff2') format('woff2'); }
+      @font-face { font-family: 'Poppins'; font-weight: 600; font-style: normal; font-display: swap; src: url('fonts/poppins-latin-600-normal.woff2') format('woff2'); }
+      body, body * { font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important; }
+      input, select, textarea { font-size: 16px; }
+      body { overflow: hidden; margin: 0; }
+      #root { display: flex; height: 100%; flex: 1; }
+    </style>
+  </head>
+  <body>
+    <noscript>Ative o JavaScript para usar o Financeiro.</noscript>
+    <div id="root"></div>
+    <script src="js/app.js" defer></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+      }
+    </script>
+  </body>
+</html>
