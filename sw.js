@@ -1,6 +1,6 @@
 // Service worker do finanças. — guarda o app para abrir sem internet.
 // A versão muda a cada atualização do app, o que renova o cache.
-const CACHE = 'financeiro-geral-dfbacaece02fecda3d9';
+const CACHE = 'financeiro-geral-dfbacaece99c2a26d65';
 const FILES = ['./', './index.html', './js/app.js', './manifest.webmanifest',
   './icons/icon-192-v3.png', './icons/icon-512-v3.png', './icons/maskable-512-v3.png',
   './icons/apple-touch-icon-v3.png', './icons/favicon-32-v3.png',
