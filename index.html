@@ -22,7 +22,8 @@
 
     <!-- Instalável como app (Android, iPhone e computador) -->
     <link rel="manifest" href="manifest.webmanifest" />
-    <meta name="theme-color" content="#F3ECE2" />
+    <meta name="theme-color" content="#F5EDE4" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1e1218" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -33,12 +34,12 @@
     <style id="expo-reset">
       html, body { height: 100%; }
       /* Fundo creme-areia (paleta Vinho e areia) */
-      html { background: #F3ECE2; }
+      html { background: #F5EDE4; }
       body {
         background:
-          radial-gradient(420px 300px at 0% 0%, rgba(198,183,162,0.55) 0%, transparent 70%),
-          radial-gradient(360px 260px at 100% 30%, rgba(231,216,195,0.9) 0%, transparent 70%),
-          #F3ECE2;
+          radial-gradient(420px 300px at 0% 0%, rgba(241,211,223,0.45) 0%, transparent 70%),
+          radial-gradient(360px 260px at 100% 30%, rgba(236,222,204,0.9) 0%, transparent 70%),
+          #F5EDE4;
         background-attachment: fixed;
       }
       /* Fonte geométrica e fina (Poppins, incluída no app — licença OFL) */
@@ -49,6 +50,11 @@
       body, body * { font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important; }
       input, select, textarea { font-size: 16px; }
       body { overflow: hidden; margin: 0; }
+      /* Modo escuro (segue o celular) */
+      @media (prefers-color-scheme: dark) {
+        html { background: #1e1218; }
+        body { background: radial-gradient(420px 300px at 0% 0%, rgba(140,58,70,0.28) 0%, transparent 70%), radial-gradient(360px 260px at 100% 30%, rgba(90,50,40,0.25) 0%, transparent 70%), #1e1218; background-attachment: fixed; }
+      }
       #root { display: flex; height: 100%; flex: 1; }
     </style>
       <!-- contador de visitas (GoatCounter): só conta aberturas, não lê dados do app -->
@@ -57,8 +63,10 @@
   <body>
     <noscript>Ative o JavaScript para usar o Planner Financeiro.</noscript>
     <div id="root"></div>
-    <script src="js/app.js?v=7c93f77278" defer></script>
+    <script src="js/app.js?v=235bfc5217" defer></script>
     <script>
+      // trocou o modo claro/escuro do aparelho: recarrega para aplicar as cores
+      try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => location.reload()); } catch (e) {}
       if ('serviceWorker' in navigator) {
         // quando sai uma versão nova, recarrega sozinho uma vez para mostrar a novidade
         let reloaded = false, had = !!navigator.serviceWorker.controller;
