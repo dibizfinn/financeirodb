@@ -1,0 +1,25 @@
+finanças. — app instalável (PWA)
+
+COMO COLOCAR NO SEU SITE
+1. Na hospedagem do institutogabrielresende.com.br (o mesmo lugar onde está a pasta "gestao"),
+   crie uma pasta chamada "financas".
+2. Envie para dentro dela TODO o conteúdo deste zip (index.html, sw.js, manifest.webmanifest,
+   e as pastas js e icons), mantendo as pastas.
+3. Acesse: https://www.institutogabrielresende.com.br/financas/
+
+COMO INSTALAR
+- iPhone (Safari): botão Compartilhar > "Adicionar à Tela de Início".
+- Android (Chrome): menu ⋮ > "Instalar app" (ou "Adicionar à tela inicial").
+- Computador (Chrome/Edge): ícone de instalar na barra de endereço, ou menu > "Instalar finanças".
+
+O app abre em tela cheia, com ícone próprio, e funciona sem internet.
+Precisa ser https (o site já é).
+
+DADOS
+Os dados ficam guardados no próprio aparelho. Celular e computador têm dados separados:
+use "Exportar backup" num e "Importar backup" no outro para levar os dados.
+O app começa vazio, só com as categorias padrão. Em "Apagar todos os dados" você zera tudo
+quando quiser (exporte um backup antes, se quiser guardar).
+
+O site não indexa esta pasta no Google (noindex), mas qualquer pessoa com o link abre o app
+— os SEUS dados, porém, só existem no seu aparelho.
