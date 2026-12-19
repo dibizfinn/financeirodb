@@ -47,7 +47,11 @@
     <script src="js/app.js" defer></script>
     <script>
       if ('serviceWorker' in navigator) {
-        addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+        // quando sai uma versão nova, recarrega sozinho uma vez para mostrar a novidade
+        let reloaded = false, had = !!navigator.serviceWorker.controller;
+        navigator.serviceWorker.addEventListener('controllerchange', () => { if (had && !reloaded) { reloaded = true; location.reload(); } });
+        addEventListener('load', () => navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(r => r.update()).catch(() => {}));
+        document.addEventListener('visibilitychange', () => { if (!document.hidden) navigator.serviceWorker.getRegistration().then(r => r && r.update()); });
       }
     </script>
   </body>
