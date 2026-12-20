@@ -54,12 +54,12 @@
       <!-- contador de visitas (GoatCounter): só conta aberturas, não lê dados do app -->
     <script data-goatcounter="https://financeirodbdi.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
       <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
-    <script>window.OneSignalDeferred=window.OneSignalDeferred||[];OneSignalDeferred.push(async function(OneSignal){await OneSignal.init({appId:"bf8bb36f-4336-445e-b6c9-918a02910804",safari_web_id:"web.onesignal.auto.599df49f-4478-46e8-9089-3c95d63b63cf",serviceWorkerPath:"financeirodb/push/onesignal/OneSignalSDKWorker.js",serviceWorkerParam:{scope:"/financeirodb/push/onesignal/"},notifyButton:{enable:false},promptOptions:{autoPrompt:false}});});</script>
+    <script>window.OneSignalDeferred=window.OneSignalDeferred||[];OneSignalDeferred.push(async function(OneSignal){await OneSignal.init({appId:"bf8bb36f-4336-445e-b6c9-918a02910804",safari_web_id:"web.onesignal.auto.599df49f-4478-46e8-9089-3c95d63b63cf",serviceWorkerPath:"financeirodb/push/onesignal/OneSignalSDKWorker.js",serviceWorkerParam:{scope:"/financeirodb/push/onesignal/"},notifyButton:{enable:false},promptOptions:{autoPrompt:false}});try{OneSignal.User.addTags({tipo:'comprador'});}catch(e){}});</script>
   </head>
   <body>
     <noscript>Ative o JavaScript para usar o Planner Financeiro.</noscript>
     <div id="root"></div>
-    <script src="js/app.js?v=bbfce4ab04" defer></script>
+    <script src="js/app.js?v=5293f01986" defer></script>
     <script>
       // trocou o modo claro/escuro do aparelho: recarrega para aplicar as cores
       try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { if (!localStorage.getItem('financeiroGeralTemaV1')) location.reload(); }); } catch (e) {}
