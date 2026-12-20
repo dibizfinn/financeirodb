@@ -1,5 +1,13 @@
 [
   {
+    "id": "2026-12-20-mes",
+    "app": "geral",
+    "data": "2026-12-20",
+    "emoji": "🎬",
+    "titulo": "Chegaram 3 novidades no Planner",
+    "texto": "Contas fixas com o que já foi pago no mês, orçamento por categoria (defina quanto quer gastar em cada uma) e a retrospectiva do mês, em telinhas para tirar print. Tudo aqui na tela inicial ♡"
+  },
+  {
     "id": "2026-12-20-avisos",
     "data": "2026-12-20",
     "emoji": "🔔",
