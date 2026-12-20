@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <script>try { var t = localStorage.getItem("financeiroGeralTemaV1"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) {}</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>Planner Financeiro</title>
+    <meta name="description" content="Spoiler: foi o delivery. Seus dados ficam só no seu celular." />
+    <meta name="robots" content="noindex, nofollow" />
+
+    <!-- Instalável como app (Android, iPhone e computador) -->
+    <link rel="manifest" href="manifest.webmanifest" />
+    <meta name="theme-color" content="#EDE6DE" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1e1218" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Planner" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon-v7.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32-v7.png" />
+
+    <style id="expo-reset">
+      html, body { height: 100%; }
+      /* Fundo creme-areia (paleta Vinho e areia) */
+      html { background: #EDE6DE; }
+      body {
+        background:
+          radial-gradient(420px 300px at 0% 0%, rgba(230,197,202,0.55) 0%, transparent 70%),
+          radial-gradient(360px 260px at 100% 30%, rgba(205,186,123,0.30) 0%, transparent 70%),
+          #EDE6DE;
+        background-attachment: fixed;
+      }
+      /* Fonte geométrica e fina (Poppins, incluída no app — licença OFL) */
+      @font-face { font-family: 'Poppins'; font-weight: 300; font-style: normal; font-display: swap; src: url('fonts/poppins-latin-300-normal.woff2') format('woff2'); }
+      @font-face { font-family: 'Poppins'; font-weight: 400; font-style: normal; font-display: swap; src: url('fonts/poppins-latin-400-normal.woff2') format('woff2'); }
+      @font-face { font-family: 'Poppins'; font-weight: 500; font-style: normal; font-display: swap; src: url('fonts/poppins-latin-500-normal.woff2') format('woff2'); }
+      @font-face { font-family: 'Poppins'; font-weight: 600; font-style: normal; font-display: swap; src: url('fonts/poppins-latin-600-normal.woff2') format('woff2'); }
+      body, body * { font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important; }
+      input, select, textarea { font-size: 16px; }
+      body { overflow: hidden; margin: 0; }
+      /* Modo escuro (segue o celular) */
+      @media (prefers-color-scheme: dark) {
+        html:not([data-theme="light"]) { background: #1e1218; }
+        html:not([data-theme="light"]) body { background: radial-gradient(420px 300px at 0% 0%, rgba(140,58,70,0.28) 0%, transparent 70%), radial-gradient(360px 260px at 100% 30%, rgba(90,50,40,0.25) 0%, transparent 70%), #1e1218; background-attachment: fixed; }
+      }
+      /* Escolha feita na lua/sol do app */
+      html[data-theme="dark"] { background: #1e1218; }
+      html[data-theme="dark"] body { background: radial-gradient(420px 300px at 0% 0%, rgba(140,58,70,0.28) 0%, transparent 70%), radial-gradient(360px 260px at 100% 30%, rgba(90,50,40,0.25) 0%, transparent 70%), #1e1218; background-attachment: fixed; }
+      html[data-theme="light"] { background: #EDE6DE; }
+      html[data-theme="light"] body {         background:           radial-gradient(420px 300px at 0% 0%, rgba(230,197,202,0.55) 0%, transparent 70%),           radial-gradient(360px 260px at 100% 30%, rgba(205,186,123,0.30) 0%, transparent 70%),           #EDE6DE;         background-attachment: fixed;       }
+      #root { display: flex; height: 100%; flex: 1; }
+    </style>
+      <!-- contador de visitas (GoatCounter): só conta aberturas, não lê dados do app -->
+    <script data-goatcounter="https://financeirodbdi.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  </head>
+  <body>
+    <noscript>Ative o JavaScript para usar o Planner Financeiro.</noscript>
+    <div id="root"></div>
+    <script src="js/app.js?v=0ee6b68277" defer></script>
+    <script>
+      // trocou o modo claro/escuro do aparelho: recarrega para aplicar as cores
+      try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { if (!localStorage.getItem('financeiroGeralTemaV1')) location.reload(); }); } catch (e) {}
+      if ('serviceWorker' in navigator) {
+        // quando sai uma versão nova, recarrega sozinho uma vez para mostrar a novidade
+        let reloaded = false, had = !!navigator.serviceWorker.controller;
+        navigator.serviceWorker.addEventListener('controllerchange', () => { if (had && !reloaded) { reloaded = true; location.reload(); } });
+        addEventListener('load', () => navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(r => r.update()).catch(() => {}));
+        document.addEventListener('visibilitychange', () => { if (!document.hidden) navigator.serviceWorker.getRegistration().then(r => r && r.update()); });
+      }
+    </script>
+  </body>
+</html>
