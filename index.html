@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="pt-BR">
   <head>
-    <script>(function(){try{var tem=false;for(var i=0;i<localStorage.length;i++){if((localStorage.key(i)||"").indexOf("financeiroGeral")===0){tem=true;break;}}if(tem)return;}catch(e){}location.replace("conheca/");})();</script>
+    <script>(function(){try{var q=new URLSearchParams(location.search);if(q.get("k")==="0a4e4c8c"){localStorage.setItem("financeiroGeralLiberadoV1","1");return;}for(var i=0;i<localStorage.length;i++){if((localStorage.key(i)||"").indexOf("financeiroGeral")===0)return;}}catch(e){return;}location.replace("conheca/");})();</script>
     <meta charset="utf-8" />
     <script>try { var t = localStorage.getItem("financeiroGeralTemaV1"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) {}</script>
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
@@ -70,7 +70,7 @@
   <body>
     <noscript>Ative o JavaScript para usar o Planner Financeiro.</noscript>
     <div id="root"></div>
-    <script src="js/app.js?v=1db5fb7336" defer></script>
+    <script src="js/app.js?v=f4084ea4b9" defer></script>
     <script>
       // trocou o modo claro/escuro do aparelho: recarrega para aplicar as cores
       try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { if (!localStorage.getItem('financeiroGeralTemaV1')) location.reload(); }); } catch (e) {}
