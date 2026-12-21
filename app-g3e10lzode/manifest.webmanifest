@@ -3,7 +3,7 @@
   "short_name": "Planner",
   "description": "Controle financeiro pessoal: lançamentos, categorias, cartões, investimentos e saldo em conta.",
   "lang": "pt-BR",
-  "start_url": "./?k=1d29475286",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
