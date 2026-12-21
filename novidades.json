@@ -1,5 +1,12 @@
 [
   {
+    "id": "2026-12-21-fatura",
+    "data": "2026-12-21",
+    "emoji": "🧾",
+    "titulo": "Importar fatura ficou bem melhor",
+    "texto": "Agora o app lê a fatura do Nubank compra por compra, mostra os estornos e deixa você trocar o nome e a categoria antes de lançar. Tem também o botão \"Marcar todas\" e, nas contas que repetem, dá para escolher até qual mês ♡"
+  },
+  {
     "id": "2026-12-20-mes",
     "data": "2026-12-20",
     "emoji": "🎬",
